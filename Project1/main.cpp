@@ -10,11 +10,21 @@ int main()
 	bool check = tc.use_of_if_initializer("Hello World", 'W');
 	if(check)
 	{
-		std::cout << "Character found!" << std::endl;
+		std::cout << "TC1 : Character found!" << std::endl;
 	}
 	else
 	{
-		std::cout << "Character not found!" << std::endl;
+		std::cout << "TC1 : Character not found!" << std::endl;
+	}
+
+	bool map_check = tc.populate_map();
+	if (map_check)
+	{
+		std::cout << "TC2 : map insert success !" << std::endl;
+	}
+	else
+	{
+		std::cout << "TC2 : map insert fail!" << std::endl;
 	}
 	return 0;
 }
